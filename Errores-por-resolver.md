@@ -1,1 +1,1 @@
-* Quitar "millones" cuando son "mil millones" o "mil billones", etc.
+* Quitar "millones" cuando son "mil millones" o "mil billones", etc. para que no se repita como "mil millones millones"
